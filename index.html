@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <!-- Inline so the page requests nothing: without it every load logs a favicon 404,
+       which is noise in front of the "no console errors" ship gate. A data URI is not
+       an asset file, so the zero-asset licence gate still holds — and fetch-games.sh
+       allowlists the www.w3.org xmlns for exactly this. Colours are the game's own
+       (SKY[0] and ACORN in src/render/palette.ts), so the tab matches the board. -->
+  <link
+    rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231e93d6'/><rect x='15' y='3' width='2' height='5' rx='1' fill='%235a3517'/><ellipse cx='16' cy='20' rx='8.5' ry='9' fill='%23c48c4a'/><rect x='4.5' y='7' width='23' height='9' rx='4.5' fill='%235a3517'/><circle cx='12.5' cy='18' r='2.2' fill='%23fff'/></svg>"
+  />
+  <title>Acorn Works</title>
+  <style>
+    /* The letterbox around the canvas. Scale.FIT means this shows on any window whose
+       aspect is not the canvas's 1.85, so it is part of the art: a vertical wash that
+       continues the sky rather than a flat swatch beside it. */
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(180deg, #1e93d6 0%, #6cc5e8 45%, #bfe6ef 100%);
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      touch-action: none;
+      overscroll-behavior: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    #game {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    canvas {
+      image-rendering: auto;
+    }
+    /* The canvas carries tabindex="0" (see src/main.ts), so it can be Tabbed to — and a
+       focusable thing with no focus ring is a keyboard trap you cannot see. `:focus-visible`
+       rather than `:focus` on purpose: the game focuses its own canvas on load so the first
+       keypress just works, and a ring drawn around the whole board before anyone has pressed
+       Tab would read as an error state. The browser only matches `:focus-visible` once focus
+       arrived by keyboard, which is exactly when the ring is worth having. */
+    canvas:focus-visible {
+      outline: 4px solid #1e93d6;
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <div id="game"></div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

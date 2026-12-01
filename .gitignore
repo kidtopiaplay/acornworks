@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vite/
+*.local
+# Smoke-test output: a screenshot of the final frame, regenerated on every run.
+scripts/smoke-*.png

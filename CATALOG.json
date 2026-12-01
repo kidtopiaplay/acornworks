@@ -1,0 +1,101 @@
+{
+  "_note": "SHIPPED 2026-08-14 — this payload is now live in site/frontend/src/data/ (games.json, gameDetails.json, genres.json and the three matching src/data/i18n/es/ files), and acornworks is in the FIRST_PARTY list in build-first-party-games.sh. Kept as the record of what was pasted where, and as the source of the hand-written Spanish. Genre is Puzzle (owner's call, 2026-08-14; it was briefly Sandbox, which made the Sandbox genre intro's \"two sandboxes\" false). If any of this text changes, change it in site/frontend/src/data/ — that is the live copy now, not this one.",
+  "catalogEntry": {
+    "id": "acornworks",
+    "name": "Acorn Works",
+    "genre": "Puzzle",
+    "license": "First-party",
+    "ageRating": "All ages",
+    "description": "Build little machines of ramps, springs and fans to roll the meadow's acorns into their nests. Try it, watch it, fix it — every acorn home makes the meadow bloom.",
+    "playable": true,
+    "playUrl": "/g/acornworks/",
+    "popularity": 3,
+    "genreColor": "#e040fb"
+  },
+  "gameDetails": {
+    "screenshot": "/screenshots/acornworks.webp",
+    "about": [
+      "Acorn Works is our own game, built here rather than borrowed: a meadow full of scattered acorns, and you build the little machines that roll each one home. Ramps, springs, fans, seesaws and speed pads snap together on a hillside, and the moment you press the big play button the whole thing comes alive — the acorn rolls, bounces and drifts exactly the way the machine you built makes it go.",
+      "The game never teaches a school fact, and it does not pretend to. What it exercises is something honest and transferable: predicting where the acorn will go, planning a few moves ahead, and fixing your machine when your prediction was wrong. That is the whole loop — place a part, run it, watch it, adjust — and every failure is just a picture of what to change next.",
+      "There are 15 levels, each a new puzzle with a longer gap, a higher ledge or a new part, and a new part arrives on the shelf when the level needs it rather than on a text screen. Finish a level with the fewest parts and it becomes a puzzle all by itself — a quiet, optional challenge that is never a gate. Progress is saved in your own browser, and the game works from the first screen with no words at all, so a kid who cannot read yet plays the whole thing."
+    ],
+    "whyKidFriendly": "Acorn Works is single-player and completely offline once it loads: no other players, no chat, no accounts, no sign-up, and nothing it does is ever sent anywhere — progress lives in your own browser. There is no violence of any kind; the acorn cannot be hurt, and when it misses the nest it pops softly and the board rewinds for another try. Nothing is timed, scored harshly or limited — there are no lives, no clock and no way to lose, only another attempt. It is made to be played with no reading at all, so even the youngest player is never stuck at a menu.",
+    "howToPlay": [
+      "Drag parts from the shelf onto the hillside, then press the big play button and watch the acorn roll. If it doesn't reach the nest, the board rewinds and you adjust until it does.",
+      "New parts appear on the shelf as the levels go on — springs for big bounces, fans and wind for sideways drifts, seesaws and speed pads for the trickier drops. Finish a level with the fewest parts and it becomes a puzzle all by itself."
+    ],
+    "controls": [
+      [
+        "Drag",
+        "Place a part from the shelf onto the hillside"
+      ],
+      [
+        "Tap a part",
+        "Rotate it or remove it"
+      ],
+      [
+        "Play button",
+        "Run the machine"
+      ],
+      [
+        "R · X",
+        "Rotate · remove the selected part"
+      ],
+      [
+        "P / ESC · M",
+        "Pause · mute"
+      ]
+    ],
+    "tips": [
+      "Watch where the acorn would have gone, not where it went — the ghost trail after a pop is the answer key.",
+      "Springs fire straight up: put one under the fall, not beside it.",
+      "A fan near a wind zone cancels the wind — or doubles it, if that's what you want."
+    ]
+  },
+  "es": {
+    "games": {
+      "description": "Construye pequeñas máquinas de rampas, resortes y ventiladores para llevar rodando las bellotas del prado hasta sus nidos. Pruébalo, míralo, arréglalo: cada bellota en casa hace florecer el prado."
+    },
+    "gameDetails": {
+      "about": [
+        "Acorn Works es un juego nuestro, hecho aquí y no prestado: un prado lleno de bellotas desperdigadas, y tú construyes las pequeñas máquinas que llevan cada una rodando hasta su casa. Rampas, resortes, ventiladores, balancines y aceleradores encajan en la ladera, y en cuanto pulsas el botón grande de play todo cobra vida: la bellota rueda, rebota y se desvía exactamente como la hace ir la máquina que has construido.",
+        "El juego no enseña ningún contenido escolar, y tampoco lo pretende. Lo que ejercita es algo honesto y que sirve fuera de aquí: predecir a dónde irá la bellota, planear unos movimientos por adelantado y arreglar tu máquina cuando la predicción falla. Ese es todo el bucle —colocar una pieza, ponerla en marcha, mirar, ajustar— y cada fallo es simplemente una imagen de qué cambiar después.",
+        "Hay 15 niveles, cada uno un rompecabezas nuevo con un hueco más largo, una repisa más alta o una pieza nueva, y las piezas nuevas llegan al estante cuando el nivel las necesita, no en una pantalla de texto. Termina un nivel con el menor número de piezas y se convierte en un rompecabezas por sí solo: un reto tranquilo y opcional que nunca bloquea el paso. El progreso se guarda en tu propio navegador, y el juego funciona desde la primera pantalla sin una sola palabra, así que un niño que todavía no sabe leer puede jugarlo entero."
+      ],
+      "howToPlay": [
+        "Arrastra piezas del estante a la ladera, pulsa el botón grande de play y mira rodar la bellota. Si no llega al nido, el tablero rebobina y tú ajustas hasta que lo consiga.",
+        "Aparecen piezas nuevas en el estante según avanzan los niveles: resortes para grandes rebotes, ventiladores y viento para desviarse de lado, balancines y aceleradores para las caídas más difíciles. Termina un nivel con el menor número de piezas y se convierte en un rompecabezas por sí solo."
+      ],
+      "tips": [
+        "Fíjate en a dónde habría ido la bellota, no en a dónde fue: el rastro fantasma que queda tras el pop es la respuesta.",
+        "Los resortes disparan recto hacia arriba: pon uno debajo de la caída, no al lado.",
+        "Un ventilador junto a una zona de viento anula el viento, o lo duplica, si es eso lo que buscas."
+      ],
+      "controls": [
+        [
+          "Arrastra",
+          "Coloca una pieza del estante en la ladera"
+        ],
+        [
+          "Toca una pieza",
+          "Gírala o quítala"
+        ],
+        [
+          "Botón de play",
+          "Pon la máquina en marcha"
+        ],
+        [
+          "R · X",
+          "Girar · quitar la pieza seleccionada"
+        ],
+        [
+          "P / ESC · M",
+          "Pausa · silenciar"
+        ]
+      ],
+      "whyKidFriendly": "Acorn Works es para un solo jugador y funciona completamente sin conexión una vez cargado: no hay otros jugadores, ni chat, ni cuentas, ni registro, y nada de lo que haces se envía a ningún sitio; el progreso vive en tu propio navegador. No hay violencia de ningún tipo: la bellota no puede hacerse daño, y cuando no acierta el nido hace un pop suave y el tablero rebobina para otro intento. Nada va contrarreloj, ni se puntúa con dureza, ni tiene límite: no hay vidas, ni reloj, ni forma de perder, solo otro intento. Está hecho para jugarse sin leer nada, así que ni el jugador más pequeño se queda atascado en un menú."
+    },
+    "genrePick": "Nuestro, y un rompecabezas que se resuelve construyendo en vez de ordenando: colocas rampas y resortes en la ladera y luego miras rodar la bellota. Nada va contrarreloj y no hay forma de perder, así que una máquina que falla es solo lo siguiente que hay que arreglar."
+  },
+  "genrePick": "Ours, and a puzzle you solve by building rather than by sorting — you place ramps and springs on a hillside, then watch the acorn run. Nothing is timed and there is no way to lose, so a machine that misses is just the next thing to fix."
+}

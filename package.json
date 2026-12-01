@@ -1,0 +1,27 @@
+{
+  "name": "acornworks",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/check-licenses.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "check:licenses": "node scripts/check-licenses.mjs",
+    "validate": "vitest run src/sim/validate.levels.test.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "smoke:input": "node scripts/smoke.input.mjs"
+  },
+  "dependencies": {
+    "matter-js": "^0.20.0",
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "@types/matter-js": "^0.19.8",
+    "typescript": "^5.9.3",
+    "vite": "^8.2.1",
+    "vitest": "^4.1.10"
+  }
+}
